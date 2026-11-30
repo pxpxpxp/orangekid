@@ -12,3 +12,8 @@
 .gameplay-showcase{margin-top:36px;scroll-margin-top:105px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);align-items:center;gap:clamp(18px,4vw,38px);border:1px solid #d8cdb9;border-left:5px solid #c56021;background:#fffdf5;padding:clamp(14px,3vw,28px);border-radius:10px}
 .gameplay-showcase h2{margin:.45rem 0 .65rem}.gameplay-showcase p{margin:0 0 1rem}.gameplay-showcase figure{min-width:0}.gameplay-showcase video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#0c1714;border-radius:7px}.gameplay-showcase figcaption{margin-top:.5rem;font-size:.875rem;color:#34473d}
 @media(max-width:680px){.gameplay-showcase{grid-template-columns:1fr;scroll-margin-top:9rem}}
+.showcase-highlights{grid-column:1/-1;border-top:1px solid #d8cdb9;padding-top:1rem}
+.showcase-highlights h3{margin:0 0 .65rem;font-size:1.15rem}
+.showcase-highlights ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 1.6rem;margin:0;padding:0 0 0 1.25rem}
+.showcase-highlights li{padding-left:.12rem}
+@media(max-width:680px){.showcase-highlights ul{grid-template-columns:1fr}}

@@ -2,7 +2,7 @@
 
 An unofficial **Ocarina of Time** clarity project targeting the **MiSTer N64 94MHz+ core**, with 640×480 LCD builds and a 640×240 progressive PVM test. Orange Kid combines crisp text, familiar artwork, selected Redux conveniences, and rendering fixes while keeping the original NTSC **20 FPS** target.
 
-**[Open the player’s guide](https://orangekid.monster/)** · [Watch the PVM Edition showcase](https://orangekid.monster/#showcase)
+**[Open the player’s guide](https://orangekid.monster/)** · [Watch the one-minute PVM Edition showcase](https://orangekid.monster/#showcase)
 
 ## Download v1
 
