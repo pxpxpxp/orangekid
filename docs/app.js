@@ -3,16 +3,17 @@ const chapters=[...document.querySelectorAll('.chapter')];
 const links=[...document.querySelectorAll('nav [data-page]')];
 const titles=['The vision','Redux additions','A clearer conversation','HUD & menus','Original Hyrule','Play & sound','Targeting MiSTer','Performance & fixes','Choose your version','About Orange Kid'];
 function showChapter(){
- let id=location.hash.slice(1)||'vision';let index=chapters.findIndex(el=>el.id===id);if(index<0){index=0;id='vision';}
+ let id=location.hash.slice(1)||'vision';const jump=id==='showcase';if(jump) id='vision';let index=chapters.findIndex(el=>el.id===id);if(index<0){index=0;id='vision';}
  chapters.forEach((el,i)=>{el.hidden=i!==index;});
  links.forEach((el,i)=>{el.classList.toggle('active',i===index);if(i===index)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  const prev=document.getElementById('prev-chapter'),next=document.getElementById('next-chapter');
  prev.setAttribute('aria-disabled',String(index===0));prev.href='#'+chapters[Math.max(0,index-1)].id;
  next.setAttribute('aria-disabled',String(index===chapters.length-1));next.href='#'+chapters[Math.min(chapters.length-1,index+1)].id;next.textContent=(titles[index+1]||'')+' →';
  document.getElementById('page-count').textContent=String(index+1).padStart(2,'0')+' / '+String(chapters.length).padStart(2,'0');document.title='Zelda 64: Orange Kid | '+titles[index];
- document.querySelectorAll('audio').forEach(el=>el.pause());
- window.scrollTo({top:0,behavior:'instant'});
+ document.querySelectorAll('audio, video').forEach(el=>el.pause());
+ if(!jump) window.scrollTo({top:0,behavior:'instant'});
  const active=links[index];active.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+ if(jump) document.getElementById('showcase').scrollIntoView({block:'start',behavior:'instant'});
 }
 window.addEventListener('hashchange',showChapter);showChapter();
 const slider=document.getElementById('text-slider');
