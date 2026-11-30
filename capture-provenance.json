@@ -1,20 +1,144 @@
 {
-  "method": "Native raw framebuffer PNG, 640x480; no postprocessing. Message_StartTextbox opens Saria message 0x1003 in Kokiri Forest for diagnostic capture.",
-  "scene": "Kokiri Forest",
-  "message_id": "0x1003",
-  "rng_seed": "0x12345678",
-  "crop_xyxy": [
-    112,
-    104,
-    512,
-    192
-  ],
-  "display": "Nearest-neighbor CSS; native crop pixels unchanged. Desktop detail at up to 2x; full frame at up to 1x.",
-  "stock_scope": "Original dialogue texture path, bilinear sampling, drop shadow, stock character and space advances within current 640x480 build. Other UI and gameplay remain Orange Kid V1.",
-  "mister_scope": "Raw framebuffer capture does not reproduce MiSTer VI deblur circuit. Reference profile documented separately.",
-  "rom_sha256": {
-    "orange": "8754e3d8cae5266fc9250d1e1525c63cb4d6af1759d590b4bde524a7fc9eaf5a",
-    "stock": "1faab8ff843e18fcd3fb25e184f55e807461db62284fa10ed6c919bbefb22e1b"
+  "stock": {
+    "game": "Ocarina of Time US 1.0 (unmodified)",
+    "md5": "5bd1fe107bf8106b2ab6650abecd54d6",
+    "sha256": "c916ab315fbe82a22169bff13d6b866e9fddc907461eb6b0a227b82acdf5b506",
+    "native_vi": "320\u00d7240 progressive"
   },
-  "release_source_restored": true
+  "orange_kid": {
+    "game": "Orange Kid PVM Edition v1.1",
+    "sha256": "11c0d70eae2ddf0da4a15ec80a13ecd81df59501ce85bdae6bc353006d786de5",
+    "native_vi": "640\u00d7240 progressive"
+  },
+  "capture": "Mupen64Plus / cxd4 LLE / Angrylion software RDP. Native 4:3 capture, presented nearest-neighbor. Edited reel is not a matched timing test.",
+  "scene_notes": "Stock Map is held as a still for the menu sequence. Dialogue shots use different scenes. Redux controls and block motion are explained in text, not demonstrated end-to-end in the reel.",
+  "hardware_validation": "Not a physical MiSTer/PVM test.",
+  "chapters": [
+    {
+      "seconds": 4,
+      "title": "Stock Zelda vs. Orange Kid",
+      "stock": [
+        "stock_d",
+        680,
+        918
+      ],
+      "orange_kid": [
+        "run3",
+        680,
+        918
+      ]
+    },
+    {
+      "seconds": 7,
+      "title": "Name entry",
+      "stock": [
+        "stock_a",
+        2110,
+        2368
+      ],
+      "orange_kid": [
+        "run2",
+        2110,
+        2368
+      ]
+    },
+    {
+      "seconds": 8,
+      "title": "New game",
+      "stock": [
+        "stock_d",
+        5630,
+        5888
+      ],
+      "orange_kid": [
+        "run2",
+        2810,
+        3068
+      ]
+    },
+    {
+      "seconds": 8,
+      "title": "Gameplay HUD",
+      "stock": [
+        "stock_d",
+        19000,
+        19478
+      ],
+      "orange_kid": [
+        "run3",
+        6600,
+        6888
+      ]
+    },
+    {
+      "seconds": 9,
+      "title": "Full-screen framing & dialogue",
+      "stock": [
+        "stock_d",
+        13470,
+        13838
+      ],
+      "orange_kid": [
+        "run3",
+        3520,
+        4118
+      ]
+    },
+    {
+      "seconds": 9,
+      "title": "The pause menu stays",
+      "stock": [
+        "stock_d",
+        19800,
+        19800
+      ],
+      "orange_kid": [
+        "run4",
+        4520,
+        5058
+      ]
+    },
+    {
+      "seconds": 5,
+      "title": "Redux: faster text and blocks",
+      "stock": [
+        "stock_d",
+        13500,
+        13838
+      ],
+      "orange_kid": [
+        "run3",
+        5720,
+        6028
+      ]
+    },
+    {
+      "seconds": 5,
+      "title": "Redux: D-pad shortcuts",
+      "stock": [
+        "stock_d",
+        19200,
+        19538
+      ],
+      "orange_kid": [
+        "run3",
+        6520,
+        6888
+      ]
+    },
+    {
+      "seconds": 6,
+      "title": "Made for a PVM",
+      "stock": [
+        "stock_d",
+        680,
+        918
+      ],
+      "orange_kid": [
+        "run3",
+        900,
+        1148
+      ]
+    }
+  ]
 }
