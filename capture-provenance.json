@@ -11,6 +11,7 @@
     "native_vi": "640\u00d7240 progressive"
   },
   "capture": "Mupen64Plus / cxd4 LLE / Angrylion software RDP. Native 4:3 capture, presented nearest-neighbor. Edited reel is not a matched timing test.",
+  "vi_gamma": "Stock game requests gamma off; PVM captured with renderer masking only VI gamma enable bit 3. Both retain game-requested VI gamma dithering. No color grading or changes to either ROM.",
   "scene_notes": "Stock Map is held as a still for the menu sequence. Dialogue shots use different scenes. Redux controls and block motion are explained in text, not demonstrated end-to-end in the reel.",
   "hardware_validation": "Not a physical MiSTer/PVM test.",
   "chapters": [
@@ -23,7 +24,7 @@
         918
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         680,
         918
       ]
@@ -37,7 +38,7 @@
         2368
       ],
       "orange_kid": [
-        "run2",
+        "gamma2",
         2110,
         2368
       ]
@@ -51,7 +52,7 @@
         5888
       ],
       "orange_kid": [
-        "run2",
+        "gamma2",
         2810,
         3068
       ]
@@ -65,7 +66,7 @@
         19478
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         6600,
         6888
       ]
@@ -79,7 +80,7 @@
         13838
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         3520,
         4118
       ]
@@ -93,7 +94,7 @@
         19800
       ],
       "orange_kid": [
-        "run4",
+        "gamma4",
         4520,
         5058
       ]
@@ -107,7 +108,7 @@
         13838
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         5720,
         6028
       ]
@@ -121,7 +122,7 @@
         19538
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         6520,
         6888
       ]
@@ -135,7 +136,7 @@
         918
       ],
       "orange_kid": [
-        "run3",
+        "gamma3",
         900,
         1148
       ]
