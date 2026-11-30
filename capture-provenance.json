@@ -141,5 +141,59 @@
         1148
       ]
     }
-  ]
+  ],
+  "matched_tree_house": {
+    "purpose": "Matched, separate from the broader feature tour. Comparable sequence/pose, not an absolute timing measurement. Both exact ROMs cold-booted and loaded byte-identical copies of stock fresh-file SRAM to present the unmodified wake-up scene. No game changes.",
+    "save_sha256": "8bd807a21c311a869f145b38b310cddd4dcfab6090e5bf86d35d070614daac0c",
+    "face_crop_common_scanout_xyxy": [
+      225,
+      68,
+      395,
+      138
+    ],
+    "pairs_stock_then_pvm": {
+      "close_up": [
+        {
+          "capture_tick": 16620,
+          "VI_width": 320,
+          "VI_height": 240,
+          "VI_control_effective": "0x13016"
+        },
+        {
+          "capture_tick": 13878,
+          "VI_width": 640,
+          "VI_height": 240,
+          "VI_control_effective": "0x3116"
+        }
+      ],
+      "cinematics": [
+        {
+          "capture_tick": 13650,
+          "VI_width": 320,
+          "VI_height": 240,
+          "VI_control_effective": "0x13016"
+        },
+        {
+          "capture_tick": 11250,
+          "VI_width": 640,
+          "VI_height": 240,
+          "VI_control_effective": "0x3116"
+        }
+      ],
+      "hud": [
+        {
+          "capture_tick": 16710,
+          "VI_width": 320,
+          "VI_height": 240,
+          "VI_control_effective": "0x13016"
+        },
+        {
+          "capture_tick": 14160,
+          "VI_width": 640,
+          "VI_height": 240,
+          "VI_control_effective": "0x3116"
+        }
+      ]
+    }
+  }
 }

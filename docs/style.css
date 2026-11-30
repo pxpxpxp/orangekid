@@ -19,3 +19,7 @@
 @media(max-width:680px){.showcase-highlights ul{grid-template-columns:1fr}}
 
 .change-inventory{margin-top:2.5rem;scroll-margin-top:1rem}.change-inventory h2{margin:.4rem 0}.change-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.1rem}.change-grid article{padding:1rem 1.2rem;border:1px solid #bdc9ba;background:#f6f2df;color:#183126;border-radius:6px}.change-grid h3{margin:0}.change-grid ul{padding-left:1.3rem;margin:.55rem 0 0}.change-grid li+li{margin-top:.65rem}.genuine-stock img{width:100%;height:auto;aspect-ratio:4/3;image-rendering:pixelated}.gameplay-showcase video{aspect-ratio:16/9!important}@media(max-width:690px){.change-grid{grid-template-columns:1fr}}
+
+.treehouse{margin-top:2.5rem;scroll-margin-top:1.5rem;padding:clamp(1rem,3vw,2rem);border:1px solid #d8cdb9;background:#f7f1e5;border-radius:1rem}
+.treehouse h2{margin:.35rem 0 .75rem}.treehouse p{max-width:75ch}.treehouse figure{margin:1.4rem 0}.treehouse figure img{display:block;width:100%;height:auto;background:#122623;border-radius:.45rem;image-rendering:pixelated}.treehouse figcaption{margin:.55rem 0 0}.treehouse .feature-tour{margin:1.5rem 0;max-width:65rem}.treehouse summary{cursor:pointer;font-weight:700}.treehouse video{display:block;width:100%;height:auto}.treehouse .button{margin-top:.35rem}
+@media(max-width:680px){.treehouse{scroll-margin-top:9rem}}
