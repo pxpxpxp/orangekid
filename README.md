@@ -4,28 +4,22 @@ An unofficial **Ocarina of Time** clarity project targeting the **MiSTer N64 94M
 
 **[Open the player’s guide](https://orangekid.monster/)** · [Watch stock Zelda vs. Orange Kid](https://orangekid.monster/#showcase)
 
-## Download v1
+## Current release · v1.2
 
-| Version | Framing | BPS patch |
+Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux. Both high-resolution editions previously re-enabled gamma, which lifted shadows and midtones. A player also observed the earlier Orange Kid build looking brighter than Redux on an Analogue 3D.
+
+| Edition | Video and presentation | Standalone BPS |
 | --- | --- | --- |
-| Normal | Original cinematic and Z-targeting bars | [Download normal](https://orangekid.monster/downloads/Zelda_64_Orange_Kid_v1.bps) |
-| Fullscreen | Removes visible cinematic and Z-targeting bars; retains cameras, projection, and timing | [Download fullscreen](https://orangekid.monster/downloads/Zelda_64_Orange_Kid_v1_Fullscreen.bps) |
+| PVM | 640×240 progressive, fullscreen cutscenes and Z-targeting, hidden gameplay HUD and timer digits | [Download PVM v1.2](docs/downloads/Zelda_64_Orange_Kid_v1.2_PVM_240p.bps) |
+| LCD Fullscreen | 640×480 interlaced, fullscreen cutscenes and Z-targeting, standard gameplay HUD | [Download LCD v1.2](docs/downloads/Zelda_64_Orange_Kid_v1.2_Fullscreen_480i.bps) |
 
-Both variants include the same text, quality-of-life, audio, and rendering changes. Fullscreen can increase graphics work by showing more of the scene.
+The PVM build includes the pixel-aligned English file-name keyboard from v1.1. Both editions require 8 MB RDRAM. To upgrade, apply the v1.2 BPS directly to a clean US 1.0 ROM and cold-boot the result.
 
-## PVM Edition v1.1 · Fullscreen + HUD-Free
+In the same blue area of the file-select screen, median luma on a 0–255 scale was **47.0 in stock**, **46.9 in Redux**, **106.5 in PVM v1.1** and **46.9 in PVM v1.2**. LCD v1.2 measured **46.8**. Both v1.2 outputs passed BPS and CIC-6105 checksum verification and emulator gameplay, pause and resume checks in Kokiri Forest. Physical Analogue 3D and MiSTer validation is pending.
 
-[Download Orange Kid PVM Edition v1.1](docs/downloads/Zelda_64_Orange_Kid_PVM_v1.1.bps). Native 640×240 progressive, fullscreen cinematics and Z-targeting, fast text and Redux shortcuts. Gameplay HUD and timer digits are hidden.
+[See the captures](https://orangekid.monster/#gamma) · [Release notes and SHA-256 checksums](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt)
 
-English name entry uses pixel-aligned lettering. All 65 keyboard positions and 4,225 exact glyph comparisons passed, along with ROM/BPS integrity, save/reopen, cancel/re-entry and gameplay emulator checks. New hardware and full-game validation remain pending.
-
-[Release notes and checksums](docs/downloads/Orange_Kid_PVM_v1.1_Release_Notes.txt).
-
-## Optional HUD-Free test builds
-
-[Normal + HUD-Free v0.6 BPS](docs/downloads/OrangeKid_HUD_Free_Test_v0_6_US10.bps) · [Fullscreen + HUD-Free v0.7 BPS](docs/downloads/OrangeKid_HUD_Free_Fullscreen_Test_v0_7_US10.bps) · [Details and regression tests](optional/hud-free/README.md)
-
-Uses normal cinematic framing. Hides the gameplay HUD while retaining timer/quest processing, targeting and pause controls. Timed-event digits and action prompts are invisible. This optional test build has automated progression/save tests and emulator smoke checks; a complete playthrough and MiSTer validation are still pending. The default v1 downloads above are unchanged.
+**PVM v1.1, LCD v1 (Normal and Fullscreen) and the earlier test patches are deprecated** as of December 10, 2026. [Historical downloads](docs/downloads/README.md#deprecated-builds)
 
 ## Apply the patch
 
@@ -46,7 +40,7 @@ The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 pro
 
 ### Picture & framing
 
-- Native 640×240 progressive on PVM, compared with stock 320×240. LCD options use native 640×480 interlaced. All keep 4:3 and the NTSC 20 FPS game target.
+- Native 640×240 progressive on PVM, compared with stock 320×240. The LCD edition uses native 640×480 interlaced. All keep 4:3 and the NTSC 20 FPS game target.
 - Fullscreen PVM and LCD editions remove visible letterbox bars from cutscenes and Z-targeting, without changing the cameras, projection, timing or targeting behavior.
 - HUD-free PVM hides the gameplay overlay and timer digits. Targeting, dialogue, quest and timer logic, and pause screens remain available. Timed events still run even when their countdown is hidden.
 - The PVM edition is designed to keep a progressive output mode for scalers and CRTs. This is not a claim that it opens pause menus faster than stock, which also uses progressive output in the scenes shown.
@@ -88,11 +82,11 @@ The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 pro
 | Dithering / LOD Textures | Original |
 | Error Overlay | Off |
 
-The guide uses real emulator footage from unmodified US 1.0 and Orange Kid PVM Edition. Emulator screenshots do not exactly reproduce MiSTer’s VI deblur output.
+The v1.2 comparison uses each game’s requested VI settings. The earlier showcase used an emulator override to present PVM v1.1 with gamma off. The MiSTer reference profile also sets VI Gamma to Off.
 
 ## Validation
 
-The final build passed build, checksum, DMA, BPS, and targeted regression checks described in the [test pipeline guide](https://orangekid.monster/downloads/Test_Pipeline_v1.txt). A full hardware playthrough and measured MiSTer FPS comparison of the final fixes have not been established.
+The [v1.2 release notes](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt) record the ROM checksums, observed VI registers, file-select measurements and gameplay checks for the current patches. The [v1 test pipeline](docs/downloads/Test_Pipeline_v1.txt) documents the earlier build, DMA, rendering and targeted regression tests.
 
 For the static website:
 
@@ -115,5 +109,3 @@ Thank you to both developers, and to the MiSTer contributors and testers whose w
 Ocarina of Time Redux was started by **[Maroc](https://github.com/Maroc-rh/Ocarina-of-Time-REDUX)**, with continuation and documentation by **[ShadowOne333](https://github.com/ShadowOne333/Zelda64-Redux-Documentation)**. Orange Kid integrates selected quality-of-life additions from this work.
 
 This is an unofficial fan project. Original game artwork belongs to its respective rights holders. No new license is assigned to third-party artwork or fonts.
-
-Fullscreen + HUD-Free v0.7 passes build integrity, timer/save and fullscreen-rendering regressions. Emulator, complete-playthrough and MiSTer checks for this combined variant remain pending. [About Orange Kid and credits](https://orangekid.monster/#about).

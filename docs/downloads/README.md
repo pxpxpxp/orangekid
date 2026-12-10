@@ -1,0 +1,23 @@
+# Orange Kid downloads
+
+**v1.2 is the current release.** Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM. The base MD5 is `5bd1fe107bf8106b2ab6650abecd54d6`. Both editions require 8 MB RDRAM and use 4:3.
+
+| v1.2 edition | BPS |
+| --- | --- |
+| PVM · 640×240 progressive, fullscreen, hidden HUD | [Download PVM](Zelda_64_Orange_Kid_v1.2_PVM_240p.bps) |
+| LCD · 640×480 interlaced, fullscreen, standard HUD | [Download LCD](Zelda_64_Orange_Kid_v1.2_Fullscreen_480i.bps) |
+
+[Release notes and checksums](Orange_Kid_v1.2_Release_Notes.txt) · [Compare stock, Redux and Orange Kid](https://orangekid.monster/#gamma)
+
+## Deprecated builds
+
+These historical downloads predate the v1.2 gamma correction. PVM v1.1 and LCD v1 were superseded on December 10, 2026. The original files remain available at their original URLs.
+
+| Previous edition | Historical patch |
+| --- | --- |
+| PVM v1.1 · 240p fullscreen, hidden HUD | [v1.1 BPS](Zelda_64_Orange_Kid_PVM_v1.1.bps) |
+| LCD v1 · 480i, original cinematic framing | [v1 Normal BPS](Zelda_64_Orange_Kid_v1.bps) |
+| LCD v1 · 480i fullscreen | [v1 Fullscreen BPS](Zelda_64_Orange_Kid_v1_Fullscreen.bps) |
+| PVM · fullscreen HUD-Free Test 3 | [Test 3 BPS](Zelda_64_Orange_Kid_PVM_240p_Fullscreen_HUD_Free_Test3.bps) |
+| LCD · original framing, hidden HUD | [v0.6 test BPS](OrangeKid_HUD_Free_Test_v0_6_US10.bps) |
+| LCD · fullscreen, hidden HUD | [v0.7 test BPS](OrangeKid_HUD_Free_Fullscreen_Test_v0_7_US10.bps) |

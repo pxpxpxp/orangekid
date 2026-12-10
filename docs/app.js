@@ -3,7 +3,7 @@ const chapters=[...document.querySelectorAll('.chapter')];
 const links=[...document.querySelectorAll('nav [data-page]')];
 const titles=['The vision','Redux additions','A clearer conversation','HUD & menus','Original Hyrule','Play & sound','Targeting MiSTer','Performance & fixes','Choose your version','About Orange Kid'];
 function showChapter(){
- let id=location.hash.slice(1)||'vision';const jump=['showcase','changes'].includes(id)?id:null;if(jump) id='vision';let index=chapters.findIndex(el=>el.id===id);if(index<0){index=0;id='vision';}
+ let id=location.hash.slice(1)||'vision';const jump=['showcase','changes','gamma'].includes(id)?id:null;if(jump) id='vision';let index=chapters.findIndex(el=>el.id===id);if(index<0){index=0;id='vision';}
  chapters.forEach((el,i)=>{el.hidden=i!==index;});
  links.forEach((el,i)=>{el.classList.toggle('active',i===index);if(i===index)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  const prev=document.getElementById('prev-chapter'),next=document.getElementById('next-chapter');

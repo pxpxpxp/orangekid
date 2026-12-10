@@ -1,12 +1,14 @@
-# Optional HUD-Free test builds
+# Deprecated HUD-Free test builds
+
+The v0.6 and v0.7 LCD test patches were archived on December 10, 2026. [Current v1.2 releases](../../docs/downloads/README.md) · [Deprecated builds](../../docs/downloads/README.md#deprecated-builds)
 
 [Normal + HUD-Free v0.6 BPS](../../docs/downloads/OrangeKid_HUD_Free_Test_v0_6_US10.bps) · [Fullscreen + HUD-Free v0.7 BPS](../../docs/downloads/OrangeKid_HUD_Free_Fullscreen_Test_v0_7_US10.bps)
 
-Apply to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 8 MB RDRAM. Choose normal framing or fullscreen framing. Existing v1 downloads remain the defaults.
+Apply to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 8 MB RDRAM. Choose normal framing or fullscreen framing. These historical patches predate the v1.2 gamma correction.
 
 HUD-Free hides hearts, magic, item/action buttons, counters, minimap, horse/minigame indicators and clock digits during gameplay. **Timers still run even though their digits are hidden.** Targeting, dialogue, pause/equip graphics and interface fades are retained.
 
-The unsafe early-return prototype is superseded. The current implementation executes the original `Interface_Draw` logic and helpers, then rewinds the overlay write pointer for four HUD command spans. It retains CPU-side updates and allocations, rather than treating every draw helper as side-effect-free. It is not a CPU optimization.
+The unsafe early-return prototype is superseded. The archived implementation executes the original `Interface_Draw` logic and helpers, then rewinds the overlay write pointer for four HUD command spans. It retains CPU-side updates and allocations, rather than treating every draw helper as side-effect-free. It is not a CPU optimization.
 
 v0.6 adds regression coverage and validation documentation. Its ROM is byte-identical to the v0.5 fix; no additional gameplay-code change was warranted by this audit. Its BPS metadata identifies v0.6.
 

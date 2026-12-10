@@ -1,6 +1,10 @@
 Zelda 64: Orange Kid — PVM Edition v1.1
 November 16, 2026
 
+DEPRECATED · December 10, 2026
+PVM v1.2 supersedes this build and restores stock and Redux VI gamma.
+Current downloads: https://orangekid.monster/#download
+
 PATCH
 Zelda_64_Orange_Kid_PVM_v1.1.bps
 Apply to a clean, big-endian Ocarina of Time USA 1.0 .z64 ROM.

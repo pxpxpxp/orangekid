@@ -1,0 +1,70 @@
+Zelda 64: Orange Kid v1.2
+December 10, 2026
+
+CURRENT PATCHES
+
+PVM 640×240 progressive, fullscreen, HUD hidden
+  Zelda_64_Orange_Kid_v1.2_PVM_240p.bps
+  BPS SHA-256     335c52e76d89d46d569de65b1168799bb83c0cee5aa6c066574bc6470185ce36
+  Output SHA-256  ca2d690b55db4b2a8d13f826656707c88e65d66de45fceec200707f3508dd071
+
+LCD 640×480 interlaced, fullscreen, standard HUD
+  Zelda_64_Orange_Kid_v1.2_Fullscreen_480i.bps
+  BPS SHA-256     465a6ba171573ce5ac2d667777356f3d109775f10d2f8d77edbb9abf430e4299
+  Output SHA-256  64c9e04b7c778d08f5959c5e0042417189481c4c98e84062c5c5d747e5b4398b
+
+Apply one patch directly to a clean, big-endian Ocarina of Time US 1.0 ROM.
+Base MD5          5bd1fe107bf8106b2ab6650abecd54d6
+Base SHA-256      c916ab315fbe82a22169bff13d6b866e9fddc907461eb6b0a227b82acdf5b506
+Use 8 MB RDRAM and 4:3. Back up the save and cold-boot the updated ROM.
+
+WHY THE PREVIOUS RELEASE LOOKED BRIGHTER
+
+The high-resolution video mode re-enabled N64 VI gamma correction, which
+lifted shadows and midtones. Stock Ocarina of Time US 1.0 and the public
+standalone OoT Redux reference both disable it during play. The v1.2 mode
+tables clear the gamma-enable bit (0x08) and retain gamma dithering.
+The earlier PVM showcase used an emulator override for its gamma-off footage.
+The v1.2 captures show each ROM's own VI settings. A player reported that
+the earlier Orange Kid build also looked brighter than Redux on an Analogue 3D.
+
+SAME FILE-SELECT PANEL
+
+Edition                    Active VI control   VI gamma    Median luma / 255
+Stock US 1.0                   0x13016            Off             47.0
+Standalone OoT Redux           0x13016            Off             46.9
+PVM v1.1                       0x0311e            On             106.5
+PVM v1.2                       0x03116            Off             46.9
+LCD Fullscreen v1              0x0305e            On             106.5
+LCD Fullscreen v1.2            0x03056            Off             46.8
+
+The sample is the unlettered blue rectangle at x=44–69%, y=40–63% in
+presented frame 1300, before display resizing. The left and top are
+included and right and bottom excluded after rounding down. The reported
+median uses 0.2126 R + 0.7152 G + 0.0722 B on the captured 8-bit values.
+These values describe the emulator's encoded output in the sampled area.
+
+VERIFICATION
+
+Both standalone BPS patches were reapplied to a clean US 1.0 image. Their
+source, target and patch CRCs passed. Output bytes matched the emulator
+test images and their CIC-6105 header checksums passed. Against the previous
+release outputs, changes are confined to VI gamma flags in the mode tables
+and recalculated header checksums.
+
+The Angrylion software renderer and cxd4 RSP ran with the cached interpreter
+and each game's own VI gamma setting. Both corrected editions reached Kokiri
+Forest from a fresh file, opened the pause map and resumed play. Display modes
+observed were 640×240 progressive and 640×480 interlaced. Physical Analogue
+3D and MiSTer/PVM testing and a full playthrough are pending.
+
+Emulator source     https://github.com/libretro/parallel-n64
+Emulator revision   df52ac47ba39cc9708ce493cd046950d8a51c886
+Redux reference     https://github.com/ShadowOne333/Ocarina-of-Time-Redux
+Redux revision      4ff8b3e4f09b5315226cac6e93771275f43b2679
+Captures            https://orangekid.monster/#gamma
+
+DEPRECATED RELEASES
+
+PVM v1.1, LCD v1 Normal and Fullscreen, and the earlier HUD test patches
+are archived. The two v1.2 BPS files above are the current downloads.
