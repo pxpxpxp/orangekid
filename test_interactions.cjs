@@ -77,7 +77,7 @@ for (const [label, url] of [
   ['Compare with stock','#showcase'], ['Watch the one-minute PVM comparison','#tour'],
   ['rupee pickup sound','#sound'], ['opening sequence','#play'], ['dialogue lettering','#text'],
   ['LCD v1.2','#lcd'], ['PVM v1.2','#pvm'], ['Apply one patch','#install'],
-  ['Standard for 4:3','#standard'], ['Widescreen R9B for 16:9','#widescreen']
+  ['Orange Kid for 4:3','#standard'], ['Fat Orange Kid R9B for 16:9','#widescreen']
 ]) {
   assert.equal(nodes.find(n => n.tag === 'a' && n.text.trim() === label)?.href, url, label);
 }
@@ -87,6 +87,8 @@ for (const [dest, parent] of Object.entries(jumps)) {
   assert.deepEqual(active(), [parent], dest);
   assert.ok(byId(dest).scrolled, dest);
 }
+assert.ok(byId('widescreen').contains(byId('fat')));
+assert.ok(!byId('standard').contains(byId('fat')));
 assert.ok(byId('tour').open);
 go('#tour');
 byId('tour').open = false;

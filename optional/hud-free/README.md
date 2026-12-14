@@ -56,4 +56,4 @@ python optional/hud-free/tests/run_fullscreen_regressions.py /path/to/fullscreen
 
 Results: [progression/save](fullscreen-progression-results.json), [fullscreen rendering](fullscreen-render-results.json), [ROM integrity](fullscreen-validation.json), [BPS validation](fullscreen-bps-validation.json).
 
-The archived v0.7 test has no recorded emulator run, full playthrough or MiSTer verification. The v0.6 results apply only to v0.6. For a current 480i patch with the gameplay HUD hidden, use [Fat Orange Kid](https://orangekid.monster/#fat).
+The archived v0.7 test has no recorded emulator run, full playthrough or MiSTer verification. The v0.6 results apply only to v0.6. For a current 480i patch with the gameplay HUD hidden, choose [Orange Kid for 4:3](https://orangekid.monster/#standard) or [Fat Orange Kid for 16:9](https://orangekid.monster/#fat).

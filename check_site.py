@@ -114,12 +114,13 @@ notes = (downloads / "Orange_Kid_v1.2_Release_Notes.txt").read_text(encoding="ut
 for url in re.findall(r"https://orangekid\.monster/\S+", notes):
     check_link(url, DOCS)
 hashes = dict(re.findall(r"(\S+\.bps)\s+BPS SHA-256\s+([0-9a-f]{64})", notes))
-for row in (downloads / "Fat_Orange_Kid_SHA256.txt").read_text().splitlines():
+for row in (downloads / "Orange_Kid_480i_HUD_Free_SHA256.txt").read_text().splitlines():
     digest, name = row.split()
     if name.endswith(".bps"):
         hashes[name] = digest
 patches = [p for p in refs if p.endswith(".bps")]
 assert len(patches) == 4 and set(patches) == {"downloads/" + name for name in hashes}
+assert [p for p in patches if "Fat_Orange_Kid" in p] == ["downloads/Fat_Orange_Kid_480i_16x9_HUD_Free_R9B.bps"]
 for file in files:
     if file.suffix == ".bps":
         patch = file.read_bytes()
