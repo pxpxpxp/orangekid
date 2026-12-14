@@ -2,7 +2,7 @@
 
 An unofficial **Ocarina of Time** clarity project targeting the **MiSTer N64 94MHz+ core**, with 640×480 LCD builds and a 640×240 progressive PVM Edition. Orange Kid combines crisp text, familiar artwork, selected Redux conveniences, and rendering fixes while keeping the original NTSC **20 FPS** target.
 
-**[Open the player’s guide](https://orangekid.monster/)** · [Watch stock Zelda vs. Orange Kid](https://orangekid.monster/#showcase)
+**[Open the player’s guide](https://orangekid.monster/)** · [Compare with stock](https://orangekid.monster/#showcase) · [Watch the PVM v1.1 video](https://orangekid.monster/#tour) · [Choose a patch](https://orangekid.monster/#download)
 
 ## Fat Orange Kid · 640×480i HUD-Free
 
@@ -10,7 +10,7 @@ Choose [Standard 4:3](docs/downloads/Fat_Orange_Kid_480i_4x3_HUD_Free.bps) or [W
 
 Both patches reproduced their expected output hashes. Emulator tests do not establish sustained 20 FPS on MiSTer or Analogue 3D. [SHA-256 checksums](docs/downloads/Fat_Orange_Kid_SHA256.txt)
 
-## Current release · v1.2
+## Orange Kid v1.2 · 4:3
 
 Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux.
 
@@ -40,15 +40,15 @@ Required base-ROM MD5:
 5bd1fe107bf8106b2ab6650abecd54d6
 ```
 
-The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 progressive**. Both use 4:3. This repository distributes BPS patches and guide assets; game ROMs are not included.
+Set your display to **16:9** for Fat Orange Kid Widescreen R9B. Use **4:3** for Fat Orange Kid Standard, Orange Kid LCD and Orange Kid PVM. The downloads contain patches. Supply your own game image.
 
 ## What changes compared with stock Ocarina of Time US 1.0
 
 ### Picture & framing
 
-- Native 640×240 progressive on PVM, compared with stock 320×240. The LCD edition uses native 640×480 interlaced. Both v1.2 editions use 4:3 and target 20 FPS.
+- PVM renders at 640×240 progressive. LCD and both Fat Orange Kid editions render at 640×480 interlaced. Only Widescreen R9B expands the view in 3D scenes. Fixed backgrounds keep their original framing.
 - Fullscreen PVM and LCD editions remove visible letterbox bars from cutscenes and Z-targeting, without changing the cameras, projection, timing or targeting behavior.
-- HUD-free PVM hides the gameplay overlay and timer digits. Targeting, dialogue, quest and timer logic, and pause screens remain available. Timed events still run even when their countdown is hidden.
+- LCD v1.2 shows the gameplay HUD. PVM and both Fat Orange Kid builds hide the gameplay overlay and timer digits. Targeting, dialogue, quest and timer logic, and pause screens remain available. Timed events still run even when their countdown is hidden.
 - The PVM edition is designed to keep a progressive output mode for scalers and CRTs. This is not a claim that it opens pause menus faster than stock, which also uses progressive output in the scenes shown.
 
 ### Gameplay & Redux
@@ -88,11 +88,11 @@ The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 pro
 | Dithering / LOD Textures | Original |
 | Error Overlay | Off |
 
-The earlier showcase used an emulator override to present PVM v1.1 with gamma off. The MiSTer reference profile also sets VI Gamma to Off.
+The [archived video](https://orangekid.monster/#tour) shows PVM v1.1 with VI gamma disabled in the emulator.
 
 ## Validation
 
-The [v1.2 release notes](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt) record the ROM checksums, observed VI registers, file-select measurements and gameplay checks for the current patches. The [v1 test pipeline](docs/downloads/Test_Pipeline_v1.txt) documents the earlier build, DMA, rendering and targeted regression tests.
+The [v1.2 release notes](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt) record the ROM checksums, observed VI registers, file-select measurements and gameplay checks for the two v1.2 patches. The [Fat Orange Kid checksums](docs/downloads/Fat_Orange_Kid_SHA256.txt) cover Standard and Widescreen R9B. The [v1 test pipeline](docs/downloads/Test_Pipeline_v1.txt) documents the original LCD builds and their DMA, rendering and regression tests. Its script paths refer to the original development kit.
 
 For the static website:
 

@@ -1,6 +1,6 @@
 # Deprecated HUD-Free test builds
 
-The v0.6 and v0.7 LCD test patches were archived on December 10, 2026. [Current v1.2 releases](../../docs/downloads/README.md) · [Deprecated builds](../../docs/downloads/README.md#deprecated-builds)
+The v0.6 and v0.7 LCD test patches were archived on December 10, 2026. [Current Orange Kid and Fat Orange Kid patches](../../docs/downloads/README.md) · [Deprecated builds](../../docs/downloads/README.md#deprecated-builds)
 
 [Normal + HUD-Free v0.6 BPS](../../docs/downloads/OrangeKid_HUD_Free_Test_v0_6_US10.bps) · [Fullscreen + HUD-Free v0.7 BPS](../../docs/downloads/OrangeKid_HUD_Free_Fullscreen_Test_v0_7_US10.bps)
 
@@ -21,7 +21,7 @@ v0.6 adds regression coverage and validation documentation. Its ROM is byte-iden
 - Tests cover main/sub countdown and count-up, timer handoff, hazard damage, eight blocking contexts, pause/resume, all three trade-item expiry/revert paths, all four endgame escape timeout/switch cases, marathon cutoff, HUD suppression, targeting retention and fades.
 - Save tests cover all three main/backup slots and checksums; 28 dungeon and 10 endgame age/scene combinations; quest/dungeon flags; child/adult forest returns; Zelda-letter/song and minimum-health recovery.
 - Mutation tests deliberately reintroduce early return, frozen countdown and missing trade-item reversion. All three are rejected.
-- Emulator smoke-check details are recorded in `emulator-validation.json`.
+- [Emulator checks for v0.6](emulator-validation.json) cover the original framing test.
 
 **A complete beginning-to-ending playthrough and MiSTer hardware validation are not established.** These checks reduce specific regression risks; they cannot guarantee every puzzle, boss, scene, cutscene or ending. Back up saves and report the scene, action and reproduction steps for any failure. Do not replace a known-working build solely on the basis of the automated tests.
 
@@ -56,4 +56,4 @@ python optional/hud-free/tests/run_fullscreen_regressions.py /path/to/fullscreen
 
 Results: [progression/save](fullscreen-progression-results.json), [fullscreen rendering](fullscreen-render-results.json), [ROM integrity](fullscreen-validation.json), [BPS validation](fullscreen-bps-validation.json).
 
-The new fullscreen variant has **not** completed emulator, full-playthrough or MiSTer hardware testing. The normal v0.6 emulator checks above do not establish runtime validation of this combined build. It remains an optional test download.
+The archived v0.7 test has no recorded emulator run, full playthrough or MiSTer verification. The v0.6 results apply only to v0.6. For a current 480i patch with the gameplay HUD hidden, use [Fat Orange Kid](https://orangekid.monster/#fat).

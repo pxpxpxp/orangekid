@@ -1,6 +1,8 @@
 # Orange Kid downloads
 
-**v1.2 is the current release.** Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM. The base MD5 is `5bd1fe107bf8106b2ab6650abecd54d6`. Both editions require 8 MB RDRAM and use 4:3.
+[Choose a patch](https://orangekid.monster/#download) for your display and HUD preference. All four builds need 8 MB RDRAM. Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 16:9 for Widescreen R9B and 4:3 for the other three builds.
+
+## Orange Kid v1.2 · 4:3
 
 | v1.2 edition | BPS |
 | --- | --- |
