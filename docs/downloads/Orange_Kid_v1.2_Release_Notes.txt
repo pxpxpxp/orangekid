@@ -62,7 +62,7 @@ Emulator source     https://github.com/libretro/parallel-n64
 Emulator revision   df52ac47ba39cc9708ce493cd046950d8a51c886
 Redux reference     https://github.com/ShadowOne333/Ocarina-of-Time-Redux
 Redux revision      4ff8b3e4f09b5315226cac6e93771275f43b2679
-Captures            https://orangekid.monster/#gamma
+Captures            https://orangekid.monster/assets/file-select-gamma-v1.2.webp
 
 DEPRECATED RELEASES
 

@@ -7,7 +7,7 @@
 | PVM · 640×240 progressive, fullscreen, hidden HUD | [Download PVM](Zelda_64_Orange_Kid_v1.2_PVM_240p.bps) |
 | LCD · 640×480 interlaced, fullscreen, standard HUD | [Download LCD](Zelda_64_Orange_Kid_v1.2_Fullscreen_480i.bps) |
 
-[Release notes and checksums](Orange_Kid_v1.2_Release_Notes.txt) · [Compare stock, Redux and Orange Kid](https://orangekid.monster/#gamma)
+[Release notes and checksums](Orange_Kid_v1.2_Release_Notes.txt)
 
 ## Fat Orange Kid · 640×480i HUD-Free
 

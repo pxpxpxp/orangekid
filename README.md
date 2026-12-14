@@ -12,7 +12,7 @@ Both patches reproduced their expected output hashes. Emulator tests do not esta
 
 ## Current release · v1.2
 
-Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux. Both high-resolution editions previously re-enabled gamma, which lifted shadows and midtones. A player also observed the earlier Orange Kid build looking brighter than Redux on an Analogue 3D.
+Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux.
 
 | Edition | Video and presentation | Standalone BPS |
 | --- | --- | --- |
@@ -21,9 +21,9 @@ Released December 10, 2026. Orange Kid now selects the same N64 Video Interface 
 
 The PVM build includes the pixel-aligned English file-name keyboard from v1.1. Both editions require 8 MB RDRAM. To upgrade, apply the v1.2 BPS directly to a clean US 1.0 ROM and cold-boot the result.
 
-In the same blue area of the file-select screen, median luma on a 0–255 scale was **47.0 in stock**, **46.9 in Redux**, **106.5 in PVM v1.1** and **46.9 in PVM v1.2**. LCD v1.2 measured **46.8**. Both v1.2 outputs passed BPS and CIC-6105 checksum verification and emulator gameplay, pause and resume checks in Kokiri Forest. Physical Analogue 3D and MiSTer validation is pending.
+Both v1.2 outputs passed BPS and CIC-6105 checksum verification and emulator gameplay, pause and resume checks in Kokiri Forest. Physical Analogue 3D and MiSTer validation is pending.
 
-[See the captures](https://orangekid.monster/#gamma) · [Release notes and SHA-256 checksums](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt)
+[Release notes and SHA-256 checksums](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt)
 
 **PVM v1.1, LCD v1 (Normal and Fullscreen) and the earlier test patches are deprecated** as of December 10, 2026. [Historical downloads](docs/downloads/README.md#deprecated-builds)
 
@@ -88,7 +88,7 @@ The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 pro
 | Dithering / LOD Textures | Original |
 | Error Overlay | Off |
 
-The v1.2 comparison uses each game’s requested VI settings. The earlier showcase used an emulator override to present PVM v1.1 with gamma off. The MiSTer reference profile also sets VI Gamma to Off.
+The earlier showcase used an emulator override to present PVM v1.1 with gamma off. The MiSTer reference profile also sets VI Gamma to Off.
 
 ## Validation
 
