@@ -9,6 +9,12 @@
 
 [Release notes and checksums](Orange_Kid_v1.2_Release_Notes.txt) · [Compare stock, Redux and Orange Kid](https://orangekid.monster/#gamma)
 
+## Fat Orange Kid · 640×480i HUD-Free
+
+Choose [Standard 4:3](Fat_Orange_Kid_480i_4x3_HUD_Free.bps) or [Widescreen 16:9 R9B](Fat_Orange_Kid_480i_16x9_HUD_Free_R9B.bps). Apply either experimental BPS directly to a clean US 1.0 big-endian image. Use 8 MB RDRAM and set your display to the selected aspect ratio. Gameplay indicators and timer digits are hidden. Timers continue to run and Start opens the pause menu.
+
+Both patches reproduced their expected output hashes. Emulator tests do not establish sustained 20 FPS on MiSTer or Analogue 3D. [SHA-256 checksums](Fat_Orange_Kid_SHA256.txt)
+
 ## Deprecated builds
 
 These historical downloads predate the v1.2 gamma correction. PVM v1.1 and LCD v1 were superseded on December 10, 2026. The original files remain available at their original URLs.

@@ -4,6 +4,12 @@ An unofficial **Ocarina of Time** clarity project targeting the **MiSTer N64 94M
 
 **[Open the player’s guide](https://orangekid.monster/)** · [Watch stock Zelda vs. Orange Kid](https://orangekid.monster/#showcase)
 
+## Fat Orange Kid · 640×480i HUD-Free
+
+Choose [Standard 4:3](docs/downloads/Fat_Orange_Kid_480i_4x3_HUD_Free.bps) or [Widescreen 16:9 R9B](docs/downloads/Fat_Orange_Kid_480i_16x9_HUD_Free_R9B.bps). Apply either experimental BPS directly to a clean US 1.0 big-endian image. Use 8 MB RDRAM and set your display to the selected aspect ratio. Gameplay indicators and timer digits are hidden. Timers continue to run and Start opens the pause menu.
+
+Both patches reproduced their expected output hashes. Emulator tests do not establish sustained 20 FPS on MiSTer or Analogue 3D. [SHA-256 checksums](docs/downloads/Fat_Orange_Kid_SHA256.txt)
+
 ## Current release · v1.2
 
 Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux. Both high-resolution editions previously re-enabled gamma, which lifted shadows and midtones. A player also observed the earlier Orange Kid build looking brighter than Redux on an Analogue 3D.
@@ -40,7 +46,7 @@ The LCD builds output **640×480 NTSC 480i**; PVM Edition outputs **640×240 pro
 
 ### Picture & framing
 
-- Native 640×240 progressive on PVM, compared with stock 320×240. The LCD edition uses native 640×480 interlaced. All keep 4:3 and the NTSC 20 FPS game target.
+- Native 640×240 progressive on PVM, compared with stock 320×240. The LCD edition uses native 640×480 interlaced. Both v1.2 editions use 4:3 and target 20 FPS.
 - Fullscreen PVM and LCD editions remove visible letterbox bars from cutscenes and Z-targeting, without changing the cameras, projection, timing or targeting behavior.
 - HUD-free PVM hides the gameplay overlay and timer digits. Targeting, dialogue, quest and timer logic, and pause screens remain available. Timed events still run even when their countdown is hidden.
 - The PVM edition is designed to keep a progressive output mode for scalers and CRTs. This is not a claim that it opens pause menus faster than stock, which also uses progressive output in the scenes shown.
