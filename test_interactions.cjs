@@ -71,12 +71,12 @@ for (const [i, chapter] of chapters.entries()) {
   assert.deepEqual(active(), [chapter.id]);
 }
 const jumps = {showcase:'vision', tour:'vision', changes:'vision', sound:'play',
-  fat:'download', standard:'download', widescreen:'download', lcd:'download', pvm:'download',
+  r9:'download', fat:'download', standard:'download', widescreen:'download', lcd:'download', pvm:'download',
   v12:'download', install:'download'};
 for (const [label, url] of [
   ['Compare with stock','#showcase'], ['Watch the one-minute PVM comparison','#tour'],
   ['rupee pickup sound','#sound'], ['opening sequence','#play'], ['dialogue lettering','#text'],
-  ['LCD v1.2','#lcd'], ['PVM v1.2','#pvm'], ['Apply one patch','#install'],
+  ['test R9','#r9'], ['LCD v1.2','#lcd'], ['PVM v1.2','#pvm'], ['Apply one patch','#install'],
   ['Orange Kid for 4:3','#standard'], ['Fat Orange Kid R9B for 16:9','#widescreen']
 ]) {
   assert.equal(nodes.find(n => n.tag === 'a' && n.text.trim() === label)?.href, url, label);

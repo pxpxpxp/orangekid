@@ -10,6 +10,18 @@ Choose [Orange Kid · 4:3](docs/downloads/Orange_Kid_480i_4x3_HUD_Free.bps) or [
 
 Both patches reproduced their expected output hashes. Emulator tests do not establish sustained 20 FPS on MiSTer or Analogue 3D. [SHA-256 checksums](docs/downloads/Orange_Kid_480i_HUD_Free_SHA256.txt)
 
+### Fat Orange Kid R9 · Experimental test build
+
+[Download R9 for 16:9](docs/downloads/Fat_Orange_Kid_480i_16x9_HUD_Free_R9.bps) · [Testing guide](https://orangekid.monster/#r9) · [SHA-256](docs/downloads/Orange_Kid_480i_HUD_Free_SHA256.txt)
+
+R9 is a separate 640×480i HUD-Free test alongside R9B. Apply the R9 patch once to a clean, big-endian US 1.0 ROM. Use 8 MB RDRAM and a 16:9 display. Never stack patches.
+
+![Fat Orange Kid R9 changes from R8. Sky commands are cached once, per-frame sky allocation is gone and pause timing was restored in the controlled replay.](docs/assets/fat-orange-kid-r9.png)
+
+In Hyrule Field, R9 caches the sky drawing commands when the sky is built. On eligible draws the measured block fell from 2,065–2,069 instructions in R8 to 113 in R9, and the extra 5,520 bytes of temporary space per draw fell to zero. Both builds matched all 961 daytime video samples. In the controlled pause replay R9 matched all 781 reference samples, up from 678 in R8.
+
+Separate ares tests showed three fields per presentation during movement. Pause timing varied slightly in the diagnostic Field test. Sustained 20 FPS on MiSTer and Analogue 3D remains unverified.
+
 ## Orange Kid v1.2 · 4:3
 
 Released December 10, 2026. Orange Kid now selects the same N64 Video Interface (VI) gamma setting as stock Ocarina of Time and standalone OoT Redux.
@@ -40,13 +52,13 @@ Required base-ROM MD5:
 5bd1fe107bf8106b2ab6650abecd54d6
 ```
 
-Set your display to **16:9** for Fat Orange Kid Widescreen R9B. Use **4:3** for Orange Kid 480i HUD-Free, Orange Kid LCD and Orange Kid PVM. The downloads contain patches. Supply your own game image.
+Set your display to **16:9** for Fat Orange Kid R9B and R9. Use **4:3** for Orange Kid 480i HUD-Free, Orange Kid LCD and Orange Kid PVM. The downloads contain patches. Supply your own game image.
 
 ## What changes compared with stock Ocarina of Time US 1.0
 
 ### Picture & framing
 
-- PVM renders at 640×240 progressive. LCD, Orange Kid 480i HUD-Free and Fat Orange Kid render at 640×480 interlaced. Only Widescreen R9B expands the view in 3D scenes. Fixed backgrounds keep their original framing.
+- PVM renders at 640×240 progressive. LCD, Orange Kid 480i HUD-Free and Fat Orange Kid render at 640×480 interlaced. Both widescreen builds expand the view in 3D scenes. Fixed backgrounds keep their original framing.
 - Fullscreen PVM and LCD editions remove visible letterbox bars from cutscenes and Z-targeting, without changing the cameras, projection, timing or targeting behavior.
 - LCD v1.2 shows the gameplay HUD. PVM, Orange Kid 480i HUD-Free and Fat Orange Kid hide the gameplay overlay and timer digits. Targeting, dialogue, quest and timer logic, and pause screens remain available. Timed events still run even when their countdown is hidden.
 - The PVM edition is designed to keep a progressive output mode for scalers and CRTs. This is not a claim that it opens pause menus faster than stock, which also uses progressive output in the scenes shown.
@@ -92,7 +104,7 @@ The [archived video](https://orangekid.monster/#tour) shows PVM v1.1 with VI gam
 
 ## Validation
 
-The [v1.2 release notes](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt) record the ROM checksums, observed VI registers, file-select measurements and gameplay checks for the two v1.2 patches. The [480i HUD-Free checksums](docs/downloads/Orange_Kid_480i_HUD_Free_SHA256.txt) cover Orange Kid 4:3 and Fat Orange Kid 16:9 R9B. The [v1 test pipeline](docs/downloads/Test_Pipeline_v1.txt) documents the original LCD builds and their DMA, rendering and regression tests. Its script paths refer to the original development kit.
+The [v1.2 release notes](docs/downloads/Orange_Kid_v1.2_Release_Notes.txt) record the ROM checksums, observed VI registers, file-select measurements and gameplay checks for the two v1.2 patches. The [480i HUD-Free checksums](docs/downloads/Orange_Kid_480i_HUD_Free_SHA256.txt) cover Orange Kid 4:3 and both Fat Orange Kid widescreen builds. The [v1 test pipeline](docs/downloads/Test_Pipeline_v1.txt) documents the original LCD builds and their DMA, rendering and regression tests. Its script paths refer to the original development kit.
 
 For the static website:
 

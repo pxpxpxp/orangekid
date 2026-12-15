@@ -1,6 +1,6 @@
 # Orange Kid downloads
 
-[Choose a patch](https://orangekid.monster/#download) for your display and HUD preference. All four builds need 8 MB RDRAM. Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 16:9 for Widescreen R9B and 4:3 for the other three builds.
+[Choose a patch](https://orangekid.monster/#download) for your display and HUD preference. All five builds need 8 MB RDRAM. Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 16:9 for Widescreen R9B or R9 and 4:3 for the other three builds.
 
 ## Orange Kid v1.2 · 4:3
 
@@ -16,6 +16,18 @@
 Choose [Orange Kid · 4:3](Orange_Kid_480i_4x3_HUD_Free.bps) or [Fat Orange Kid · 16:9 R9B](Fat_Orange_Kid_480i_16x9_HUD_Free_R9B.bps). Apply either experimental BPS directly to a clean US 1.0 big-endian image. Use 8 MB RDRAM and set your display to the selected aspect ratio. Gameplay indicators and timer digits are hidden. Timers continue to run and Start opens the pause menu.
 
 Both patches reproduced their expected output hashes. Emulator tests do not establish sustained 20 FPS on MiSTer or Analogue 3D. [SHA-256 checksums](Orange_Kid_480i_HUD_Free_SHA256.txt)
+
+### Fat Orange Kid R9 · Experimental test build
+
+[Download R9 for 16:9](Fat_Orange_Kid_480i_16x9_HUD_Free_R9.bps) · [Testing guide](https://orangekid.monster/#r9) · [SHA-256](Orange_Kid_480i_HUD_Free_SHA256.txt)
+
+R9 is a separate 640×480i HUD-Free test alongside R9B. Apply the R9 patch once to a clean, big-endian US 1.0 ROM. Use 8 MB RDRAM and a 16:9 display. Never stack patches.
+
+![Fat Orange Kid R9 changes from R8. Sky commands are cached once, per-frame sky allocation is gone and pause timing was restored in the controlled replay.](../assets/fat-orange-kid-r9.png)
+
+In Hyrule Field, R9 caches the sky drawing commands when the sky is built. On eligible draws the measured block fell from 2,065–2,069 instructions in R8 to 113 in R9, and the extra 5,520 bytes of temporary space per draw fell to zero. Both builds matched all 961 daytime video samples. In the controlled pause replay R9 matched all 781 reference samples, up from 678 in R8.
+
+Separate ares tests showed three fields per presentation during movement. Pause timing varied slightly in the diagnostic Field test. Sustained 20 FPS on MiSTer and Analogue 3D remains unverified.
 
 ## Deprecated builds
 

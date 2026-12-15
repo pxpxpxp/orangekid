@@ -13,3 +13,14 @@
 #download .version-grid + p{margin-top:1rem}
 .hero-copy .button{margin:0 .25rem .6rem 0}
 .hero-copy .hero-facts{margin-top:1rem}
+/* Standalone widescreen test, separate from the R9B download. */
+#r9{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(20px,2.5vw,36px);padding:clamp(16px,2vw,28px);margin:2rem 0;border:1px solid #b8c7b7;border-radius:8px;background:#f9f7ef}
+#r9 .r9-art,#r9 img{display:block;width:100%;height:auto;border-radius:5px}
+#r9 .r9-tag{color:#7a4912;letter-spacing:.09em;text-transform:uppercase;font-size:12px;font-weight:800;margin:0 0 6px}
+#r9 h2{margin:0 0 .5rem;font-size:clamp(23px,2vw,30px)}
+#r9 p,#r9 details{font-size:14px;line-height:1.55}
+#r9 .r9-help{margin:14px 0;font-size:13px}
+#r9 details{border:0;border-top:1px solid #d0d5c4;padding:12px 0 0;margin:0}
+#r9 summary{cursor:pointer;font-weight:700}
+@media(max-width:980px){#r9{grid-template-columns:1fr}#r9 .r9-art{max-width:640px;margin:auto}}
+@media(max-width:520px){#r9 .button{width:100%}}
