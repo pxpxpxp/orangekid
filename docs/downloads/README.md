@@ -23,7 +23,7 @@ Both patches reproduced their expected output hashes. Emulator tests do not esta
 
 R9 is a separate 640×480i HUD-Free test alongside R9B. Apply the R9 patch once to a clean, big-endian US 1.0 ROM. Use 8 MB RDRAM and a 16:9 display. Never stack patches.
 
-![Fat Orange Kid R9 changes from R8. Sky commands are cached once, per-frame sky allocation is gone and pause timing was restored in the controlled replay.](../assets/fat-orange-kid-r9.png)
+![hey TWEEK, listen — Fat Orange Kid R9 changes from R8. Sky commands are cached once, per-frame sky allocation is gone and pause timing was restored in the controlled replay.](../assets/fat-orange-kid-r9.png)
 
 In Hyrule Field, R9 caches the sky drawing commands when the sky is built. On eligible draws the measured block fell from 2,065–2,069 instructions in R8 to 113 in R9, and the extra 5,520 bytes of temporary space per draw fell to zero. Both builds matched all 961 daytime video samples. In the controlled pause replay R9 matched all 781 reference samples, up from 678 in R8.
 

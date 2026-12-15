@@ -106,7 +106,7 @@ for file in (ROOT / "README.md", DOCS / "downloads/README.md", ROOT / "optional/
     for url in re.findall(r"\]\(([^)]+)\)", file.read_text(encoding="utf-8")):
         check_link(url, file.parent)
 for name in images:
-    with Image.open(DOCS / name) as image:
+    with Image.open(DOCS / unquote(urlsplit(name).path)) as image:
         image.verify()
 
 downloads = DOCS / "downloads"
