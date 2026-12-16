@@ -1,6 +1,6 @@
 # Zelda 64: Orange Kid
 
-An unofficial **Ocarina of Time** clarity project targeting **MiSTer N64 94MHz+** and **Analogue 3D**, with 640×480 LCD builds and a 640×240 progressive PVM Edition. Orange Kid combines crisp text, familiar artwork, selected Redux conveniences, and rendering fixes while keeping the original NTSC **20 FPS** target.
+An unofficial **Ocarina of Time** clarity project targeting **MiSTer N64 94MHz+** and **Analogue 3D**, with 640×480 LCD builds and a 640×240 progressive PVM Edition. Orange Kid combines crisp text, familiar artwork, [Redux shortcuts, faster dialogue and quicker block movement](https://orangekid.monster/#redux), and rendering fixes while keeping the original NTSC **20 FPS** target.
 
 **[Open the player’s guide](https://orangekid.monster/)** · [Compare with stock](https://orangekid.monster/#showcase) · [Watch the PVM v1.1 video](https://orangekid.monster/#tour) · [Choose a patch](https://orangekid.monster/#download)
 

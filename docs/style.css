@@ -116,7 +116,18 @@ summary:hover,details[open]>summary{color:var(--copper)}
 table{width:min(100%,600px);border-collapse:collapse;text-align:left;font-size:15px}
 th,td{border-bottom:1px solid var(--rule);padding:8px 0}
 td{text-align:right}
-.controls{display:grid;grid-template-columns:auto 1fr;gap:8px 0;align-items:center}
+.lead a{display:inline-block;color:#ffbf69;text-decoration-thickness:1px;text-underline-offset:4px}
+.lead a:hover{color:white}
+#redux{background:#edf1e7;border:1px solid var(--rule);border-radius:9px;padding:clamp(16px,2.4vw,28px);margin-bottom:26px}
+#redux-title{font-size:clamp(19px,2vw,23px);letter-spacing:-.02em;margin-bottom:18px}
+.redux-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px)}
+.redux-grid h4{font-size:16px;color:var(--green)}
+.redux-grid p{font-size:15px;margin-top:7px;max-width:56rem}
+.redux-grid p+h4{margin-top:20px}
+.controls{display:grid;gap:6px;margin:12px 0;font-size:15px}
+.controls>div{display:grid;grid-template-columns:110px 1fr;align-items:center}
+.controls dt{font-weight:600}
+.controls dd{margin:0}
 kbd{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--pine);color:white;border-radius:4px;font:18px/1 sans-serif;margin-right:8px}
 audio{display:block;width:100%;margin-top:10px}
 .hash{flex-wrap:wrap;gap:12px}
@@ -141,6 +152,9 @@ footer a{white-space:nowrap}
   footer .wrap{flex-wrap:wrap;gap:16px}
 }
 @media(max-width:760px){
+  .redux-grid{grid-template-columns:1fr;gap:20px}
+  .controls>div{grid-template-columns:98px 1fr}
+  .controls{font-size:14px}
   :root{--head:56px}
   .repo{display:none}
   .brand{font-size:25px;gap:7px}

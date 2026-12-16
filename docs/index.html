@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://orangekid.monster/">
 <meta property="og:url" content="https://orangekid.monster/">
 <link rel="preload" href="assets/orange-kid.otf" as="font" type="font/otf" crossorigin>
-<link rel="stylesheet" href="style.css?v=grove1">
+<link rel="stylesheet" href="style.css?v=redux1">
 <script src="app.js?v=grove1" defer></script>
 </head>
 <body id="vision">
@@ -42,7 +42,7 @@
     <div class="copy">
       <p class="eyebrow">Ocarina of Time <i></i> Nintendo 64</p>
       <h1 id="vision-title">Orange <span>Kid</span></h1>
-      <p class="lead">Sharper lettering, higher resolution and D&#8209;pad shortcuts for <em>Ocarina of Time</em> on MiSTer and Analogue&nbsp;3D.</p>
+      <p class="lead">Sharper lettering, higher resolution and <a href="#redux">Redux features</a> for <em>Ocarina of Time</em> on MiSTer and Analogue&nbsp;3D.</p>
       <div class="actions">
         <a class="primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Choose a patch</a>
         <a class="watch" href="#tour"><span aria-hidden="true"></span> Watch comparison</a>
@@ -145,6 +145,27 @@
 <section class="wrap block" id="changes" aria-labelledby="changes-title">
   <h2 id="changes-title">What changes in the game</h2>
   <p class="summary">The original game renders at 320×240. Orange Kid doubles the horizontal resolution to 640×240 on PVM and renders at 640×480 in every 480i build. Fat Orange Kid widens the view in 3D scenes. Fixed backgrounds keep their original framing.</p>
+  <section id="redux" aria-labelledby="redux-title">
+    <h3 id="redux-title">From Ocarina of Time Redux</h3>
+    <div class="redux-grid">
+      <div>
+        <h4>D-pad shortcuts</h4>
+        <dl class="controls">
+          <div><dt><kbd aria-hidden="true">↑</kbd> Up</dt><dd>Use the Lens of Truth</dd></div>
+          <div><dt><kbd aria-hidden="true">↓</kbd> Down</dt><dd>Play the ocarina</dd></div>
+          <div><dt><kbd aria-hidden="true">←</kbd> Left</dt><dd>Toggle Iron Boots</dd></div>
+          <div><dt><kbd aria-hidden="true">→</kbd> Right</dt><dd>Toggle Hover Boots</dd></div>
+        </dl>
+        <p>You need the item first. Only adult Link can swap boots. Press the same direction again to return to Kokiri Boots.</p>
+      </div>
+      <div>
+        <h4>Faster dialogue</h4>
+        <p>The game displays up to 12 characters per update in ordinary English dialogue. Choices, scripted pauses, deliberately slow lines and credits keep their original timing.</p>
+        <h4>Faster block movement</h4>
+        <p>Link pushes and pulls blocks in fewer frames. Each block moves the same distance and stops in the same place.</p>
+      </div>
+    </div>
+  </section>
   <details id="tour">
     <summary>Watch stock vs. Orange Kid <span>1:01</span></summary>
     <div class="inside">
@@ -166,23 +187,9 @@
       <figure><img loading="lazy" src="assets/links-treehouse-hud.webp" width="1064" height="432" alt="Stock hearts and prompts on the left, clear gameplay view on the right"><figcaption>PVM hides the overlay once control returns.</figcaption></figure>
     </div>
   </details>
-  <details id="redux">
-    <summary id="redux-title">D-pad shortcuts and faster movement</summary>
-    <div class="inside">
-      <p>These shortcuts come from Ocarina of Time Redux. You must own each item. Only adult Link can swap boots. Press the same direction again to return to Kokiri Boots.</p>
-      <dl class="controls">
-        <dt><kbd>↑</kbd> Up</dt><dd>Lens of Truth</dd>
-        <dt><kbd>↓</kbd> Down</dt><dd>Ocarina</dd>
-        <dt><kbd>←</kbd> Left</dt><dd>Iron Boots</dd>
-        <dt><kbd>→</kbd> Right</dt><dd>Hover Boots</dd>
-      </dl>
-      <p>Block pushes and pulls take fewer frames. Each block moves the same distance as before.</p>
-    </div>
-  </details>
   <details id="text">
     <summary id="text-title">Dialogue and lettering</summary>
     <div class="inside">
-      <p>Ordinary English dialogue reveals up to 12 characters per update. Choices, scripted pauses, deliberately slow lines and credits keep their original timing.</p>
       <div class="pair">
         <figure><img loading="lazy" src="assets/stock-dialogue.webp" width="640" height="480" alt="Original typeface in an Ocarina of Time conversation"><figcaption>Stock US 1.0</figcaption></figure>
         <figure><img loading="lazy" src="assets/orange-dialogue-gamma-off.webp" width="640" height="480" alt="Orange Kid lettering in a Kokiri Forest conversation"><figcaption>Orange Kid PVM · A different line of dialogue</figcaption></figure>
