@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 110" shape-rendering="crispEdges">
+  <defs>
+    <path id="fir" d="M-2 0v-9h-12v-3h3v-4h3v-4h-4v-3h3v-5h3v-5h-3v-4h3v-5h2v-6h2v-6h1v-5h2v5h1v6h2v6h2v5h3v4H6v5h3v5h3v3H8v4h3v4h3v3H2v9Z"/>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(0 6) scale(.8)"/>
+      <use xlink:href="#fir" x="16" y="1"/>
+      <use xlink:href="#fir" transform="translate(33 9) scale(.72)"/>
+      <use xlink:href="#fir" transform="translate(51 8) scale(1.3)"/>
+      <use xlink:href="#fir" x="70" y="6"/>
+      <use xlink:href="#fir" transform="translate(88 12) scale(1.14)"/>
+      <use xlink:href="#fir" x="105" y="4"/>
+    </g>
+  </defs>
+  <g fill="#12382e">
+    <use xlink:href="#grove" x="0" y="98"/><use xlink:href="#grove" x="120" y="106"/>
+    <use xlink:href="#grove" x="240" y="93"/><use xlink:href="#grove" x="360" y="97"/>
+    <use xlink:href="#grove" x="480" y="103"/><use xlink:href="#grove" x="600" y="95"/>
+    <path d="M0 85h720v25H0z"/>
+  </g>
+  <g fill="#0b2823">
+    <use xlink:href="#grove" transform="translate(0 109) scale(1.5)"/>
+    <use xlink:href="#grove" transform="translate(180 132) scale(1.5)"/>
+    <use xlink:href="#grove" transform="translate(360 138) scale(1.5)"/>
+    <use xlink:href="#grove" transform="translate(540 121) scale(1.5)"/>
+    <path d="M0 102h720v8H0z"/>
+  </g>
+  <path fill="#eaca7c" d="M12 25h2v2h-2zM91 59h1v1h-1zM287 87h1v1h-1zM339 19h1v1h-1zM365 45h2v2h-2zM687 29h1v1h-1zM636 62h2v2h-2z"/>
+</svg>
