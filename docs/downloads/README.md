@@ -1,6 +1,6 @@
 # Orange Kid downloads
 
-[Choose a patch](https://orangekid.monster/#download) for your display and HUD preference. All five builds need 8 MB RDRAM. Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 16:9 for Fat Orange Kid R9B or R10 and 4:3 for the other three builds.
+[Choose a patch](https://orangekid.monster/#download) for your display and HUD preference. All five builds target [MiSTer](https://orangekid.monster/#mister) and [Analogue 3D](https://orangekid.monster/#analogue) with 8 MB RDRAM. Apply one patch to a clean, big-endian Ocarina of Time US 1.0 ROM with MD5 `5bd1fe107bf8106b2ab6650abecd54d6`. Use 16:9 for Fat Orange Kid R9B or R10 and 4:3 for the other three builds.
 
 ## Orange Kid v1.2 · 4:3
 

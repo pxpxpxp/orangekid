@@ -1,6 +1,6 @@
 # Zelda 64: Orange Kid
 
-An unofficial **Ocarina of Time** clarity project targeting the **MiSTer N64 94MHz+ core**, with 640×480 LCD builds and a 640×240 progressive PVM Edition. Orange Kid combines crisp text, familiar artwork, selected Redux conveniences, and rendering fixes while keeping the original NTSC **20 FPS** target.
+An unofficial **Ocarina of Time** clarity project targeting **MiSTer N64 94MHz+** and **Analogue 3D**, with 640×480 LCD builds and a 640×240 progressive PVM Edition. Orange Kid combines crisp text, familiar artwork, selected Redux conveniences, and rendering fixes while keeping the original NTSC **20 FPS** target.
 
 **[Open the player’s guide](https://orangekid.monster/)** · [Compare with stock](https://orangekid.monster/#showcase) · [Watch the PVM v1.1 video](https://orangekid.monster/#tour) · [Choose a patch](https://orangekid.monster/#download)
 
@@ -39,7 +39,7 @@ Both v1.2 outputs passed BPS and CIC-6105 checksum verification and emulator gam
 
 1. Supply a clean, big-endian **Ocarina of Time US 1.0** ROM.
 2. Apply your chosen BPS patch with a BPS-compatible patcher.
-3. Load the resulting ROM on the **MiSTer N64 94MHz+ core** with **8 MB RDRAM**.
+3. Use **8 MB RDRAM** on either platform. On MiSTer, use the **N64 94MHz+ core**. On Analogue 3D, enable **Virtual Expansion Pak** under [Settings → Hardware → General](https://www.analogue.co/support/3d/guide/settings).
 4. Keep a save backup. Start fresh rather than loading an emulator savestate containing older code and assets.
 
 Required base-ROM MD5:

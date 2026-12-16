@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102d27">
-<title>Orange Kid · Ocarina of Time patches for MiSTer</title>
-<meta name="description" content="Download Orange Kid for 4:3 or Fat Orange Kid for 16:9. Compare 240p and 480i, choose a gameplay HUD, and set up Ocarina of Time US 1.0 on MiSTer.">
+<title>Orange Kid · Ocarina of Time patches for MiSTer and Analogue 3D</title>
+<meta name="description" content="Download Orange Kid for 4:3 or Fat Orange Kid for 16:9. Compare 240p and 480i, choose a gameplay HUD, and set up Ocarina of Time US 1.0 on MiSTer and Analogue 3D.">
 <link rel="canonical" href="https://orangekid.monster/">
 <meta property="og:url" content="https://orangekid.monster/">
 <link rel="preload" href="assets/orange-kid.otf" as="font" type="font/otf" crossorigin>
@@ -42,7 +42,7 @@
     <div class="copy">
       <p class="eyebrow">Ocarina of Time <i></i> Nintendo 64</p>
       <h1 id="vision-title">Orange <span>Kid</span></h1>
-      <p class="lead">Sharper lettering, higher resolution and D-pad shortcuts for <em>Ocarina of Time</em> on MiSTer.</p>
+      <p class="lead">Sharper lettering, higher resolution and D&#8209;pad shortcuts for <em>Ocarina of Time</em> on MiSTer and Analogue&nbsp;3D.</p>
       <div class="actions">
         <a class="primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Choose a patch</a>
         <a class="watch" href="#tour"><span aria-hidden="true"></span> Watch comparison</a>
@@ -101,11 +101,11 @@
 </section>
 
 <section class="wrap block" id="install" aria-labelledby="setup-title">
-  <h2 id="setup-title">Install on MiSTer</h2>
+  <h2 id="setup-title">Setup for MiSTer and Analogue&nbsp;3D</h2>
   <ol class="steps">
     <li><h3>Check your ROM</h3><p>Back up your save. Start with a clean, big-endian Ocarina of Time US 1.0 ROM, even when upgrading.</p></li>
     <li><h3>Apply one patch</h3><p>Open a BPS patcher, select the BPS file and your clean ROM, then save the result as a new file.</p></li>
-    <li><h3>Cold boot the game</h3><p>Use the MiSTer N64 94MHz+ core with 8 MB RDRAM. Set your display to 4:3 for Orange Kid or 16:9 for Fat Orange Kid.</p></li>
+    <li><h3>Cold boot the game</h3><p>Both platforms need 8 MB of RDRAM. Use 4:3 for Orange Kid or 16:9 for Fat Orange Kid. Check your platform settings below.</p></li>
   </ol>
   <details id="verify">
     <summary>ROM and patch checksums</summary>
@@ -116,9 +116,9 @@
     </div>
   </details>
   <details id="mister">
-    <summary id="mister-title">MiSTer video settings</summary>
+    <summary id="mister-title">MiSTer settings</summary>
     <div class="inside">
-      <p>These are the project’s reference settings. The screenshots on this page come from an emulator, so your display and scaler can affect the final image.</p>
+      <p>Use the N64 94MHz+ core with 8 MB of RDRAM. The table shows the project’s reference video settings.</p>
       <table aria-label="Reference MiSTer video profile"><tbody>
         <tr><th>Video Out</th><td>Original (VI)</td></tr>
         <tr><th>VI Colorbits</th><td>24</td></tr>
@@ -131,6 +131,13 @@
         <tr><th>Dithering / LOD Textures</th><td>Original</td></tr>
         <tr><th>Error Overlay</th><td>Off</td></tr>
       </tbody></table>
+    </div>
+  </details>
+  <details id="analogue">
+    <summary>Analogue 3D settings</summary>
+    <div class="inside">
+      <p>In <strong>Settings → Hardware → General</strong>, enable <strong>Virtual Expansion Pak</strong> for the 8 MB of memory Orange Kid needs. Use the same BPS patches listed above.</p>
+      <p><a href="https://www.analogue.co/support/3d/guide/settings">Analogue 3D settings guide</a></p>
     </div>
   </details>
 </section>
@@ -226,7 +233,7 @@
 
 <section class="wrap block" id="performance" aria-labelledby="performance-title">
   <h2 id="performance-title">Testing and credits</h2>
-  <p class="summary">All five patches passed integrity checks and targeted emulator tests. The game targets 20 FPS. A full playthrough is still pending. Sustained 20 FPS on MiSTer and Analogue 3D remains unverified.</p>
+  <p class="summary">All five patches passed integrity checks and targeted emulator tests. The screenshots on this page are emulator captures. The game targets 20 FPS. A full playthrough is still pending. Sustained 20 FPS on MiSTer and Analogue 3D remains unverified.</p>
   <details>
     <summary>Rendering and emulator results</summary>
     <div class="inside">
